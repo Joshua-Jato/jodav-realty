@@ -1,0 +1,6 @@
+{
+  "name": "Jodav Realty",
+  "description": "Premium real estate developer offering quality modern residential villas, luxury apartments, and land investments in Port Harcourt, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
